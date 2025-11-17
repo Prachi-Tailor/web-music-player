@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player-container">
+    <h2>🎵 Web Music Player</h2>
+
+    <!-- Playlist Section -->
+    <div class="playlist">
+        <h3>Playlist</h3>
+        <ul id="playlist"></ul>
+    </div>
+
+    <!-- Music Controls -->
+    <div class="controls">
+        <p id="currentSong">Select a song</p>
+
+        <audio id="audio"></audio>
+
+        <div class="buttons">
+            <button onclick="prevSong()">⏮ Prev</button>
+            <button onclick="playPause()">⏯ Play/Pause</button>
+            <button onclick="nextSong()">⏭ Next</button>
+        </div>
+
+        <!-- Progress Bar -->
+        <input type="range" id="progress" value="0" onchange="setProgress()">
+
+        <!-- Volume Control -->
+        <label>Volume: </label>
+        <input type="range" id="volume" min="0" max="1" step="0.1" onchange="changeVolume()">
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
